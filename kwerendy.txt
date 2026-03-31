@@ -1,0 +1,4 @@
+ZAPYTANIE 1: select tytul, plik from zdjecia where polubienia >= 100;
+ZAPYTANIE 2: SELECT plik, tytul, polubienia, imie, nazwisko FROM zdjecia JOIN autorzy ON zdjecia.autorzy_id = autorzy.id ORDER BY nazwisko;
+ZAPYTANIE 3: SELECT imie, COUNT(*) FROM zdjecia JOIN autorzy ON autorzy_id = autorzy.id GROUP BY imie;
+ZAPYTANIE 4: alter table zdjecia add column rozmiarPliku int;
